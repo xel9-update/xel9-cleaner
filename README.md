@@ -12,21 +12,20 @@ This is the **official download repository** for the XEL9 apps by 1Pixel Inc.: i
 
 | 앱 | 릴리즈 태그 | 설명 |
 |---|---|---|
-| **XEL9-Z** | `vX.Y.Z` (예: `v0.5.1`) | 암호화 보관함·압축 프로그램 (Windows, macOS) |
 | **XEL9-C** | `XEL9-C-vX.Y.Z` (예: `XEL9-C-v0.2.0`) | 보안 중심 PC 정리·최적화 도구 (Windows, macOS) |
 
-다른 XEL9 앱은 `<앱 이름>-vX.Y.Z` 형식의 태그로 이 목록에 더해집니다.
+XEL9-Z(암호화 보관함·압축 프로그램)는 자기 저장소 https://github.com/xel9-update/xel9-z 에서 배포합니다.
 
 ## 내려받기 / Download
 
-각 릴리즈의 **Assets**에서 운영체제에 맞는 파일을 받습니다. XEL9-Z 설치 파일은 버전 없는 이름으로도 올라가 있어, 아래 링크는 항상 XEL9-Z 최신판을 줍니다.
-XEL9-C는 `XEL9-C-v…` 릴리즈의 Assets에서 받습니다(파일 이름이 `XEL9-C_…`로 시작).
+XEL9-C는 `XEL9-C-v…` 릴리즈의 **Assets**에서 운영체제에 맞는 파일을 받습니다(파일 이름이 `XEL9-C_…`로 시작).
 
-| 운영체제 | 파일 | 최신판 링크 |
-|---|---|---|
-| Windows 10/11 (x64) | 설치 프로그램 `.exe` (권장), `.msi` | [XEL9-Z_x64-setup.exe](../../releases/latest/download/XEL9-Z_x64-setup.exe) |
-| macOS 11 이상 (Apple Silicon·Intel) | `.dmg` | [XEL9-Z_universal.dmg](../../releases/latest/download/XEL9-Z_universal.dmg) |
-| 명령줄 도구 (CLI) | `xel9-z-cli-*.zip` / `.tar.gz` | 릴리즈의 Assets |
+| 운영체제 | 파일 |
+|---|---|
+| Windows 10/11 (x64) | 설치 프로그램 `-setup.exe` (권장), `.msi` |
+| macOS 11 이상 (Apple Silicon·Intel) | `.dmg` |
+| Linux (x64) | `.deb`, `.rpm`, `.AppImage` |
+| 명령줄 도구 (CLI) | `xel9-c-cli-*.zip` / `.tar.gz` |
 
 ## 업데이트 / Updating
 
@@ -37,12 +36,12 @@ XEL9-C는 `XEL9-C-v…` 릴리즈의 Assets에서 받습니다(파일 이름이 
 
 ### 직접 받아서 업데이트하기
 
-자동 업데이트를 쓰지 않거나 실패했을 때는 최신 설치 파일을 받아 **기존 앱 위에 설치**하면 됩니다. 설정, 우클릭 메뉴, 신뢰 목록, 보관함은 그대로 남습니다.
+자동 업데이트를 쓰지 않거나 실패했을 때는 최신 설치 파일을 받아 **기존 앱 위에 설치**하면 됩니다. 설정과 활동 기록은 그대로 남습니다.
 
-1. 위 표나 [최신 릴리즈](../../releases/latest)에서 운영체제에 맞는 파일을 받습니다.
+1. [릴리즈 목록](../../releases)의 가장 새 `XEL9-C-v…`에서 운영체제에 맞는 파일을 받습니다.
 2. (권장) 같은 릴리즈의 `SHA256SUMS`로 파일이 온전한지 확인합니다.
    - macOS: `shasum -a 256 -c SHA256SUMS --ignore-missing`
-   - Windows (PowerShell): `Get-FileHash .\XEL9-Z_0.5.1_x64-setup.exe -Algorithm SHA256` 결과를 `SHA256SUMS`의 같은 이름 줄과 비교
+   - Windows (PowerShell): `Get-FileHash .\XEL9-C_0.18.0_x64-setup.exe -Algorithm SHA256` 결과를 `SHA256SUMS`의 같은 이름 줄과 비교
 3. 운영체제별로 설치합니다.
    - **Windows:** 앱을 닫고 받은 `-setup.exe`를 실행합니다. 같은 위치에 덮어 설치됩니다(`.msi`로 설치했다면 새 `.msi`를 실행).
    - **macOS:** 앱을 종료하고 `.dmg`를 열어 앱을 **응용 프로그램** 폴더로 끌어다 놓은 뒤 "대치"를 고릅니다.
