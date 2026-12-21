@@ -18,7 +18,7 @@ All files, including the command-line tool and checksums: [Releases](../../relea
 
 ## Install
 
-- **Windows:** run the downloaded file and follow the steps. The publisher is shown as "1Pixel Inc."
+- **Windows:** run the downloaded file and follow the steps. Version 0.18.0 is not yet code-signed, so Windows SmartScreen may warn you: check that the file came from this page, then choose "More info → Run anyway".
 - **macOS:** open the `.dmg` and drag XEL9-C into the **Applications** folder.
 - **Linux:** double-click the `.deb` or `.rpm` to install it. The AppImage runs as it is once you make it executable.
 
@@ -60,7 +60,7 @@ To do it by hand, download the file for your system from the table above and ins
 ## Download safely
 
 - Get XEL9-C **only from this page and https://www.xel9.com**.
-- The Windows files are signed by "1Pixel Inc.", and the macOS app is signed and notarized by Apple.
+- The macOS app is signed and notarized by Apple. Windows files are signed by "1Pixel Inc." from the next version on; 0.18.0 is not yet signed.
 - To check that a download is intact, see [Installation and Updates](../../wiki/Installation-and-Updates).
 
 ## Contact
