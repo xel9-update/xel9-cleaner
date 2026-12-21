@@ -1,66 +1,74 @@
-# XEL9 releases
+# XEL9 Cleaner (XEL9-C)
 
-XEL9 앱의 **공식 배포 저장소**입니다. 1Pixel Inc.가 만든 XEL9 앱의 설치 파일과 자동 업데이트 파일을 여기서 내려받습니다.
-소스 코드는 이 저장소에 없습니다. 파일은 각 앱의 빌드가 서명한 뒤 자동으로 올립니다.
+**Clean safely. Run light.**
 
-This is the **official download repository** for the XEL9 apps by 1Pixel Inc.: installers and auto-update packages, published automatically by each app's build. No source code is kept here.
+XEL9 Cleaner is a PC cleanup and optimization app for Windows, macOS and Linux. It finds caches, temporary files, logs, big files, duplicate files and startup items, shows you what it found, and removes only what you choose. Nothing is deleted until you press **Clean**. No ads, no prompts to pay, no usage tracking.
 
-- 홈페이지 / Website: https://www.xel9.com
-- 릴리즈 목록 / All releases: [Releases](../../releases)
+## Download
 
-## 앱 / Apps
+Current version: **0.18.0**.
 
-| 앱 | 릴리즈 태그 | 설명 |
-|---|---|---|
-| **XEL9-C** | `XEL9-C-vX.Y.Z` (예: `XEL9-C-v0.2.0`) | 보안 중심 PC 정리·최적화 도구 (Windows, macOS) |
-
-XEL9-Z(암호화 보관함·압축 프로그램)는 자기 저장소 https://github.com/xel9-update/xel9-z 에서 배포합니다.
-
-## 내려받기 / Download
-
-XEL9-C는 `XEL9-C-v…` 릴리즈의 **Assets**에서 운영체제에 맞는 파일을 받습니다(파일 이름이 `XEL9-C_…`로 시작).
-
-| 운영체제 | 파일 |
+| System | Download |
 |---|---|
-| Windows 10/11 (x64) | 설치 프로그램 `-setup.exe` (권장), `.msi` |
-| macOS 11 이상 (Apple Silicon·Intel) | `.dmg` |
-| Linux (x64) | `.deb`, `.rpm`, `.AppImage` |
-| 명령줄 도구 (CLI) | `xel9-c-cli-*.zip` / `.tar.gz` |
+| **Windows 10 and 11** (64-bit) | [XEL9-C installer (.exe)](https://github.com/xel9-update/xel9-cleaner/releases/download/XEL9-C-v0.18.0/XEL9-C_0.18.0_x64-setup.exe) |
+| **macOS** (Apple Silicon and Intel) | [XEL9-C disk image (.dmg)](https://github.com/xel9-update/xel9-cleaner/releases/download/XEL9-C-v0.18.0/XEL9-C_0.18.0_universal.dmg) |
+| **Linux** (64-bit) | [.deb](https://github.com/xel9-update/xel9-cleaner/releases/download/XEL9-C-v0.18.0/XEL9-C_0.18.0_amd64.deb) · [.rpm](https://github.com/xel9-update/xel9-cleaner/releases/download/XEL9-C-v0.18.0/XEL9-C-0.18.0-1.x86_64.rpm) · [AppImage](https://github.com/xel9-update/xel9-cleaner/releases/download/XEL9-C-v0.18.0/XEL9-C_0.18.0_amd64.AppImage) |
 
-## 업데이트 / Updating
+All files, including the command-line tool and checksums: [Releases](../../releases).
 
-### 자동 업데이트
+## Install
 
-앱의 **설정 → 업데이트**에서 확인하거나 "앱을 시작할 때 업데이트 확인"을 켜 두면, 앱이 새 버전을 알려 주고 받아서 설치합니다.
-업데이트 파일은 앱에 들어 있는 공개 키로 서명을 확인하며, 맞지 않으면 설치하지 않습니다.
+- **Windows:** run the downloaded file and follow the steps. The publisher is shown as "1Pixel Inc."
+- **macOS:** open the `.dmg` and drag XEL9-C into the **Applications** folder.
+- **Linux:** double-click the `.deb` or `.rpm` to install it. The AppImage runs as it is once you make it executable.
 
-### 직접 받아서 업데이트하기
+## What it does
 
-자동 업데이트를 쓰지 않거나 실패했을 때는 최신 설치 파일을 받아 **기존 앱 위에 설치**하면 됩니다. 설정과 활동 기록은 그대로 남습니다.
+- **Smart Scan:** one button checks everything with recommended settings (caches, privacy traces, risky startup items, big files, duplicates, empty folders, memory). A scan never deletes anything.
+- **System cleanup:** caches, temporary files, logs, browser and AI-app caches, developer-tool caches. Each item shows a risk level and a one-line explanation in plain words.
+- **Space map:** see which folders take the most space.
+- **Large and duplicate files:** find them and send them to the Trash. One copy of every duplicate is always kept.
+- **Startup items:** see what starts when you sign in, with warning signs. You can turn items off and back on; nothing is deleted.
+- **Remove programs:** removes an app together with the files it leaves behind.
+- **Tools:** external drives (eject and clean junk files), software updates, memory optimize, and on Windows privacy settings, services, saved Wi-Fi and broken registry paths. All are opt-in and, where possible, reversible.
+- **Recovery archive:** optionally keep a compressed, encrypted copy of cleaned logs and developer caches for a few days (needs XEL9-Z).
+- **Desktop app and command line:** the `x9c` command can do everything the app does, even on a server without a screen.
 
-1. [릴리즈 목록](../../releases)의 가장 새 `XEL9-C-v…`에서 운영체제에 맞는 파일을 받습니다.
-2. (권장) 같은 릴리즈의 `SHA256SUMS`로 파일이 온전한지 확인합니다.
-   - macOS: `shasum -a 256 -c SHA256SUMS --ignore-missing`
-   - Windows (PowerShell): `Get-FileHash .\XEL9-C_0.18.0_x64-setup.exe -Algorithm SHA256` 결과를 `SHA256SUMS`의 같은 이름 줄과 비교
-3. 운영체제별로 설치합니다.
-   - **Windows:** 앱을 닫고 받은 `-setup.exe`를 실행합니다. 같은 위치에 덮어 설치됩니다(`.msi`로 설치했다면 새 `.msi`를 실행).
-   - **macOS:** 앱을 종료하고 `.dmg`를 열어 앱을 **응용 프로그램** 폴더로 끌어다 놓은 뒤 "대치"를 고릅니다.
-4. 앱을 다시 열어 **설정 → 정보**에서 버전을 확인합니다.
+## Safe by design
 
-릴리즈에는 앱이 자동 업데이트에 쓰는 파일(`*.app.tar.gz`, `*-setup.exe`)도 함께 있습니다. 직접 설치할 때는 위 표의 설치 파일을 쓰면 됩니다.
+- Nothing is removed until you press **Clean**, and every delete is checked again right before it happens.
+- Your documents and photos are never selected for you.
+- Large and duplicate files go to the Trash, so you can get them back.
+- Startup items are only turned off, never deleted.
+- Browser passwords, cookies you want to keep and sign-in sessions are protected.
+- No telemetry. The app connects to the internet only when you check for updates, and that is off by default.
 
-### 안전하게 받기
+## How to use it
 
-- XEL9 앱은 **이 저장소와 https://www.xel9.com 에서만** 받으세요. 다른 곳에서 받은 파일은 실행하지 마세요.
-- macOS 앱은 Apple Developer ID로 서명하고 공증(notarization)을 받았습니다.
-- Windows에서 처음 실행할 때 SmartScreen이 경고하면, 이 저장소나 홈페이지에서 받은 파일인지 확인한 뒤 "추가 정보 → 실행"을 누릅니다.
-- 보안 문제를 발견하면 홈페이지의 연락처로 알려 주세요.
+The [wiki](../../wiki) has a user guide.
 
-## 저작권 / Copyright
+- [Installation and Updates](../../wiki/Installation-and-Updates)
+- [Desktop App Guide](../../wiki/Desktop-App-Guide): scanning, cleaning, tools, settings
+- [Command-Line Guide](../../wiki/Command-Line-Guide): the `x9c` command for people who work in a terminal
+
+## Updating
+
+Open **Settings → Updates** in the app and click **Check now**, or turn on "Check for updates when the app starts". Downloaded updates are signature-checked before they are installed.
+
+To do it by hand, download the file for your system from the table above and install it over the existing app. Your settings stay as they are.
+
+## Download safely
+
+- Get XEL9-C **only from this page and https://www.xel9.com**.
+- The Windows files are signed by "1Pixel Inc.", and the macOS app is signed and notarized by Apple.
+- To check that a download is intact, see [Installation and Updates](../../wiki/Installation-and-Updates).
+
+## Contact
+
+For questions and problem reports, use the contact details on the [website](https://www.xel9.com).
+
+---
 
 © 2026 XEL9 by 1Pixel Inc. All Rights Reserved.
 
-XEL9 앱은 1Pixel Inc.의 비공개(proprietary) 소프트웨어입니다. 이 저장소의 파일은 개인과 조직이 해당 앱을 설치·업데이트하는 용도로 배포됩니다. 1Pixel Inc.의 허락 없이 수정하거나, 다른 곳에 다시 배포하거나, 판매할 수 없습니다.
-앱에 쓰인 오픈소스 구성 요소의 라이선스는 앱의 **설정 → 정보 → 서드파티 라이선스**와 설치 폴더의 `THIRD_PARTY_NOTICES.md`에 있습니다.
-
-XEL9 apps are proprietary software of 1Pixel Inc. The files here are provided for installing and updating the apps; modifying, redistributing or selling them without permission is not allowed. Open-source components are listed in each app (Settings → About → Open-source licenses) and in `THIRD_PARTY_NOTICES.md` in the installation folder.
+XEL9-C is software of 1Pixel Inc. The files here are provided for installing and updating the app; modifying, redistributing or selling them without permission is not allowed. Licenses of the third-party components are listed in the app under **Settings → About**.
