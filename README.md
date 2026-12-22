@@ -8,9 +8,9 @@ These links always give the latest version.
 
 | System | Download |
 |---|---|
-| **Windows 10 and 11** (64-bit) | [Installer (.exe)](../../releases/latest/download/XEL9-C_x64-setup.exe) |
-| **macOS 11 or later** (Apple Silicon and Intel) | [Disk image (.dmg)](../../releases/latest/download/XEL9-C_universal.dmg) |
-| **Linux** (64-bit) | [.deb](../../releases/latest/download/XEL9-C_amd64.deb) · [.rpm](../../releases/latest/download/XEL9-C.x86_64.rpm) · [AppImage](../../releases/latest/download/XEL9-C_amd64.AppImage) |
+| **Windows 10 and 11** (64-bit) | [Installer (.exe)](../../releases/latest/download/XEL9-Cleaner_x64-setup.exe) |
+| **macOS 11 or later** (Apple Silicon and Intel) | [Disk image (.dmg)](../../releases/latest/download/XEL9-Cleaner_universal.dmg) |
+| **Linux** (64-bit) | [.deb](../../releases/latest/download/XEL9-Cleaner_amd64.deb) · [.rpm](../../releases/latest/download/XEL9-Cleaner.x86_64.rpm) · [AppImage](../../releases/latest/download/XEL9-Cleaner_amd64.AppImage) |
 
 ## Install
 
